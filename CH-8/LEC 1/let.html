@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let m=10; //global variable
+        function fun1(){
+            let n=20; //local variable
+            if (n<25){
+                let p=5; //block level
+                console.log(p*m);
+            }
+            //It gives ReferenceError!
+            console.log(p); //because of the let keyword, it is only defined at the block level we can use var keyword so it can be accessible.
+            console.log(m+n);
+            m=20; //not allowed
+            console.log(m);// Error:- m has already been initailized.
+            console.log(y);
+            let y=100; //RefernceError
+        }
+        fun1();
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

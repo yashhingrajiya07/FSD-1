@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        const i=10; //global variable
+        function my(){
+            const i=9; //local variable
+            console.log(i);
+        }
+        my();
+        console.log(i);
+        const i1=5; 
+        i1=2; //We cannot override a const variable like var keyword.
+        console.log(i1); //TypeError:-Assignment to constant variable.
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
