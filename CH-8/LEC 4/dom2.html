@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function change(){
+            var r=document.getElementsByClassName("test");
+            console.log(r);
+            r[1].innerHTML="Updated by index";
+            for(var i of r){
+                i.innerHTML="updated by for -- of";
+                i.style.color="green";
+                i.style.fontSize="35px";
+            }
+            var x=document.querySelectorAll("h3");
+            for(var j=0;j<x.length;j++){
+                x[j].style.backgroundColor="lightgreen";
+                x[j].innerHTML="Updated text"
+            }
+        }
+    </script>
+</head>
+<body>
+    <p class="test" id="i1">Good morning</p>
+    <h3 class="test" id="i2">B2 Student</h3>
+    <h3>Dom manipulator</h3>
+    <button onclick="change()">Change</button>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <p id="i1">First</p>
+    <h1 id="i2">Second</h1>
+    <img src="moon.png" alt="photo" height="200" width="200">
+    <button onclick="my()">Change</button>
+    <script>
+        function my(){
+            var a=document.getElementById("i1");
+            a.innerHTML="<b>UpdatedFirst</b>";
+            a.style.color="blue";
+            a.style.textAlign="center";
+            var b=document.getElementById("i2");
+            b.innerText="<i>UpdatedSecond</i>";
+            b.setAttribute("title","Hello");
+            var r = b.getAttribute("title");
+            // alert(r);
+            document.querySelector("img").setAttribute("src","moon.png")
+        }
+    </script>
+</body>
+</html>
