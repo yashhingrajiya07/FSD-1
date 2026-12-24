@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function my(){
+            var arr1=[10,6,9,15,13];
+            var arr2=[8,5,7];
+            var arr=[arr1,arr2];
+            console.log(arr);
+
+            var a=[...arr1,...arr2];
+            console.log(a);
+
+            var x=Math.max(...a);
+            console.log(x)
+        }
+        my() 
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

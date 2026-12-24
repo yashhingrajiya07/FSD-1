@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var a="Hello";
+        var b=a+"Good Morning";
+        console.log(b);
+        var x=`${a},Good Morning!`;
+        console.log(x)
+        var y='${a}';
+        console.log(y)
+
+        var p=5;
+        var q="10";
+        var add=`Addition is ${p+q}`;
+        // in multiline with "" are not allowd but with `` allow
+        var s=`hello
+        how are you`;
+        console.log(s);
+
+        var t=`<table border="1">
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                </tr>
+                <tr>
+                    <td>ABC</td>
+                    <td>${a}</td>
+                </tr>
+            </table>`
+        document.write(t)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
