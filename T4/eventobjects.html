@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        function send(e){
+            e.preventDefault();
+            alert("Submitted");
+        }
+        function first(e){
+            console.log(e.target);
+            alert(e.target.value);
+        } 
+        function checktype(e){
+            alert(e.type);
+        }
+        function keycheck(e){
+            alert(`Key: ${e.key},keycode: ${e.keyCode}`);
+        }
+        function checkbutton(e){
+            if(e.button===0){alert("left");}
+            else if(e.button===1){alert("middle");}
+            else{alert("right");}
+        }
+    </script>
+</head>
+<body onkeypress="keycheck(event)">
+    <from onsubmit="send(event)">
+        <select onchange="first(event)">
+           <option value=" ">Select</option>
+           <option value="fsd1">FSD1</option>
+           <option value="Python1">Python1</option>
+        </select>
+        <input type="submit" value="submit">
+    </from>
+    <button onmousedown="checkbutton(event)">Click here</button>
+    <p onclick="checktype(event)">Test</p>
+</body>
+</html>
