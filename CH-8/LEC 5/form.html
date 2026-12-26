@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function myform(){
+            var u=document.getElementById("i1").value;
+            var c=document.querySelector("#i2").value;
+            alert(`Name: ${u} , city: ${c}`)
+        }
+        function fun1(e){
+            e.value = e.value.toUpperCase();
+            e.style.color="purple"
+        }
+        function fun2(e){
+            e.style.backgroundColor="grey";
+            e.style.textTransform="lowercase";
+        }
+        function fun3(e){
+            e.style.backgroundColor="lightgreen";
+            e.style.color="red";
+        }
+        function fun4(e){
+            e.style.border="5px solid blue";
+            e.style.backgroundColor="white";
+        }
+    </script>
+</head>
+<body>
+    <form onsubmit="myform()" onmouseover="this.style.border='5px dashed red';" onmouseout="this.style.border='5px solid black';" style="border: 3px solid; padding: 20px; display: block; margin: 10px auto; width: 50%;">
+        <input placeholder="username" oninput="fun1(this)" onblur="fun2(this)" id="i1"><br>
+        <input placeholder="city" onchange="fun3(this)" onfocus="fun4(this)" id="i2"><br>
+        <input type="submit">
+    </form>
+    
+</body>
+</html>
